@@ -1,0 +1,6 @@
+{
+  "name": "VoltSync",
+  "description": "AI-powered sustainable EV fleet scheduling, predictive energy modeling, route optimization, and smart charging management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
